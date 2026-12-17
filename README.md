@@ -1,6 +1,6 @@
 # Hi, I'm Agzamjon Yusupov 👋
 
-**Software Developer · Artificial Intelligence · Embedded Systems & IoT**
+**Software Developer · Artificial Intelligence · Embedded Systems & IoT**<br>
 📍 Tashkent, Uzbekistan
 
 I'm an information systems engineer with a Master's in Artificial Intelligence from
@@ -13,7 +13,7 @@ Kimyo International University in Tashkent. I work on computer vision, NLP, and 
   - NLP: built training datasets for a model that identifies the purpose of financial transactions
 
 ## 🎓 Education
-- **MSc, Artificial Intelligence** — Kimyo International University in Tashkent (2026)
+- **MSc, Artificial Intelligence** — Kimyo International University in Tashkent (2026)<br>
   Thesis: *Development of an Environmental Monitoring System Based on IoT and Big Data*
 - **BSc, Information Systems Engineering** — Kimyo International University in Tashkent (2024)
 
